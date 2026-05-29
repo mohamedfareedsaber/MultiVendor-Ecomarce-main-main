@@ -1,0 +1,23 @@
+{
+    email mohamedfareedsaber.2008@gmail.com
+}
+
+http:// {
+    redir https://{host}{uri}
+}
+
+falconbold.com, www.falconbold.com {
+    handle /api/* {
+        reverse_proxy backend:5000
+    }
+
+    reverse_proxy frontend:3000
+}
+
+dashboard.falconbold.com {
+    reverse_proxy dashboard:3000
+}
+
+portainer.falconbold.com {
+    reverse_proxy portainer:9000
+}

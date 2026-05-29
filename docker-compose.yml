@@ -1,0 +1,47 @@
+services:
+  portainer:
+    image: portainer/portainer-ce:latest
+    restart: unless-stopped
+    volumes:
+      - portainer-data:/data
+      - /var/run/docker.sock:/var/run/docker.sock
+
+  backend:
+    build: ./backend
+    restart: always
+    environment:
+      - NODE_ENV=production
+
+  frontend:
+    build: ./client
+    restart: always
+
+  dashboard:
+    build: ./dashboard
+    restart: always
+
+  mongo: 
+    image: mongo
+    restart: always
+    volumes:
+      - mongo-data:/data/db
+
+  caddy:
+    image: caddy
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile
+      - caddy_data:/data
+      - caddy_config:/config
+    depends_on:
+      - backend
+      - frontend
+      - dashboard
+
+volumes:
+  portainer-data:
+  mongo-data:
+  caddy_data:
+  caddy_config:

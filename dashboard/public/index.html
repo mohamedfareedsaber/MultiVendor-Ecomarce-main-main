@@ -1,0 +1,75 @@
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+<link rel="icon" href="%PUBLIC_URL%/images/FBB.jpeg" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#000000" />
+    <meta
+      name="description"
+      content="Web site created using create-react-app"
+    />
+    <link rel="apple-touch-icon" href="images/FBB.jpeg" />
+   
+    <link rel="manifest" href="images/FBB.jpeg" />
+ 
+    <title>Dashboard</title>
+
+    <style>
+        /* These styles will apply ONLY when printing */
+        @media print {
+            body {
+                margin: 0 !important;
+                padding: 0 !important;
+                /* You might want to set a specific font size for print for readability */
+                font-size: 10pt;
+            }
+
+            /* Hide elements that are part of your app's main layout but not the invoice */
+            /* For example, if you have a navigation bar or sidebar */
+            .sidebar, .navbar, .header-other-elements {
+                display: none !important;
+            }
+
+            /* Ensure the invoice container itself has no shadow or background for print */
+            .invoice-print-container {
+                background-color: white !important;
+                box-shadow: none !important;
+                padding: 0 !important;
+                margin: 0 !important;
+                width: 100% !important; /* Ensure it takes full width for print */
+                min-height: auto !important; /* Let content define height */
+            }
+
+            .invoice-box {
+                /* Reset any box shadows or backgrounds that might come from non-print styles */
+                box-shadow: none !important;
+                background-color: white !important;
+                border: none !important; /* Remove any border */
+                width: auto !important; /* Allow browser to fit to page */
+                min-height: auto !important;
+                margin: 0 !important;
+                padding: 0 !important; /* Important: remove padding here if the invoice content itself has padding */
+            }
+
+            /* Make sure colors print properly (especially backgrounds) */
+            * {
+                -webkit-print-color-adjust: exact !important; /* For Chrome/Safari */
+                color-adjust: exact !important; /* Standard */
+            }
+
+            /* Hide any elements that are interactive or irrelevant for print (e.g., buttons if you added one) */
+            .no-print {
+                display: none !important;
+            }
+        }
+    </style>
+  </head>
+  <body>
+    <noscript>You need to enable JavaScript to run this app.</noscript>
+    <div id="root"></div>
+
+  </body>
+</html>

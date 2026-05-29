@@ -1,0 +1,40 @@
+{
+  "short_name": "FBB",
+  "name": "FBB React App",
+  "icons": [
+    {
+      "src": "/images/FBB.jpg",
+      "sizes": "16x16",
+      "type": "image/jpeg"
+    },
+    {
+      "src": "images/FBB.jpeg",
+      "sizes": "24x24",
+      "type": "image/jpeg"
+    },
+    {
+      "src": "images/FBB.jpeg",
+      "sizes": "32x32",
+      "type": "image/jpeg"
+    },
+    {
+      "src": "images/FBB.jpeg",
+      "sizes": "64x64",
+      "type": "image/jpeg"
+    },
+    {
+      "src": "images/FBB.jpeg",
+      "sizes": "192x192",
+      "type": "image/jpeg"
+    },
+    {
+      "src": "images/FBB.jpeg",
+      "sizes": "512x512",
+      "type": "image/jpeg"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#000000",
+  "background_color": "#ffffff"
+}

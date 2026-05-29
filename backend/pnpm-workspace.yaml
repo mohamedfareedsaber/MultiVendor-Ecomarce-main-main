@@ -1,0 +1,5 @@
+onlyBuiltDependencies:
+  - '@google/genai'
+  - bcrypt
+  - core-js
+  - protobufjs
