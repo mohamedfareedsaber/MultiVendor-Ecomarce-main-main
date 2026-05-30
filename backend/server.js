@@ -21,7 +21,9 @@ app.use(
       "https://falconbold.com",
       "http://134.122.65.173:3000",
       "http://134.122.65.173:3001",
-      "https://dashboard.falconbold.com"
+      "https://dashboard.falconbold.com",
+      "https://ecommerce-client.yeniseycloud.com",
+      "https://ecommerce-dashboard.yeniseycloud.com"
     ],
     credentials: true,
     exposedHeaders: ["set-cookie"],
@@ -37,7 +39,7 @@ app.use(cookieParser());
 // Socket.IO setup
 const io = require("socket.io")(server, {
     cors: {
-      origin:["http://localhost:3000","http://localhost:3001", "http://134.122.65.173:3000","http://134.122.65.173:3001","https://falconbold.com","https://dashboard.falconbold.com"],
+      origin:["http://localhost:3000","http://localhost:3001", "http://134.122.65.173:3000","http://134.122.65.173:3001","https://falconbold.com","https://dashboard.falconbold.com","https://ecommerce-client.yeniseycloud.com","https://ecommerce-dashboard.yeniseycloud.com"],
       methods: ["GET", "POST"],
       withCredentials: true,
       transports: ['websocket', 'polling']
